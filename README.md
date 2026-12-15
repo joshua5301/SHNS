@@ -32,5 +32,5 @@ python main.py --dataset home --p 5.0 --T0 30 --cand_size_exp 12
 
 ### Epinions
 ```
-python main.py --dataset epinions --p 2.0 --T0 245 --cand_size_exp 12
+python main.py --dataset epinions --p 3.0 --T0 90 --cand_size_exp 12
 ```
