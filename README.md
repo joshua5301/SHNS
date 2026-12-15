@@ -2,7 +2,7 @@
 
 **Hard but Not Too Hard: Semi-Hard Negative Sampling for Implicit Collaborative Filtering**
 
-This repository provides the official PyTorch implementation of SHNS.
+This repository provides the official PyTorch implementation of SHNS ([CIKM 2026](https://dl.acm.org/doi/10.1145/3799682.3840570)).
 
 ## Environments
 We used Python 3.14.4 with the following packages:

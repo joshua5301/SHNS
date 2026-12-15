@@ -34,7 +34,7 @@ class Trainer:
         user_neg = user_embeddings[users].unsqueeze(1) * item_embeddings[neg_cand]
         user_neg = torch.sum(user_neg, dim=-1)
 
-        alpha = 20 / self.dataset.item_cnt + (self.hyperparams['epoch'] / self.hyperparams['T0']) ** self.hyperparams['p']
+        alpha = self.hyperparams['K'] / self.dataset.item_cnt + (self.hyperparams['epoch'] / self.hyperparams['T0']) ** self.hyperparams['p']
         alpha = min(alpha, 1)
 
         neg_rank = alpha * (C - 1)

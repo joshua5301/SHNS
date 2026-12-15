@@ -16,6 +16,7 @@ def get_hyperparams():
     parser.add_argument("--cand_size_exp", type=int, default=12)
     parser.add_argument("--T0", type=float, default=35.0)
     parser.add_argument("--p", type=float, default=3.5)
+    parser.add_argument("--K", type=int, default=0)
     parser.add_argument("--seed", type=int, default=42)
 
     args = parser.parse_args()
